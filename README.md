@@ -1,8 +1,8 @@
 # Campus Network: Prim's MST & Dijkstra's Shortest Path
 
 ## Team Members
-- Ilay Mordan
-- Roi <Last Name>
+- Elay Mordan
+- Roi Linik
 
 ## Compiler Version
 - Checked with `g++ --version` (C++17)
